@@ -1,0 +1,17 @@
+[9588:25784:1128/151625.830:VERBOSE1:chrome\updater\updater.cc:411] Version: 143.0.7482.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\Update\GoogleUpdate.exe" 
+[9588:25784:1128/151625.830:VERBOSE1:chrome\updater\updater.cc:414] OS version: 10.0.26100.7171, System uptime (seconds): 836376, parent pid: 12976
+[9588:25784:1128/151625.831:VERBOSE1:chrome\updater\updater.cc:325] available: 4905052K, total: 17167672K
+[11028:2588:1128/151625.866:VERBOSE1:chrome\updater\updater.cc:411] Version: 143.0.7482.0, opt, x86_64, command line: "C:\Program Files (x86)\Google\Update\GoogleUpdate.exe" --crash-handler --system "--database=C:\Program Files (x86)\Google\GoogleUpdater\143.0.7482.0\Crashpad" --url=https://clients2.google.com/cr/report --annotation=prod=Update4 --annotation=ver=143.0.7482.0 "--attachment=C:\Program Files (x86)\Google\GoogleUpdater\updater.log" --initial-client-data=0x278,0x27c,0x280,0x254,0x284,0x7ff68ea18e44,0x7ff68ea18e50,0x7ff68ea18e60
+[11028:2588:1128/151625.867:VERBOSE1:chrome\updater\updater.cc:414] OS version: 10.0.26100.7171, System uptime (seconds): 836376, parent pid: 9588
+[11028:2588:1128/151625.867:VERBOSE1:chrome\updater\updater.cc:325] available: 4856960K, total: 17167672K
+[9588:25784:1128/151625.873:VERBOSE1:chrome\updater\crash_reporter.cc:120] Crash handler launched and ready.
+[9588:25784:1128/151625.874:ERROR:chrome\updater\crash_client.cc:116] Failed to fetch completed crash reports: 3
+[9588:25784:1128/151625.875:ERROR:chrome\updater\crash_client.cc:132] Failed to fetch pending crash reports: 3
+[9588:25784:1128/151625.876:VERBOSE2:chrome\updater\usage_stats_permissions_win.cc:77] usage stats enabled by app {8a69d345-d564-463c-aff1-a69d9e530f96}
+[9588:25784:1128/151625.877:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\143.0.7482.0\Crashpad\settings.dat: Отказано в доступе. (0x5)
+[9588:25784:1128/151625.878:ERROR:third_party\crashpad\crashpad\util\file\file_io_win.cc:181] CreateFile C:\Program Files (x86)\Google\GoogleUpdater\143.0.7482.0\Crashpad\settings.dat: Отказано в доступе. (0x5)
+[9588:25784:1128/151625.879:VERBOSE1:chrome\updater\updater.cc:97] Crash reporting initialized.
+[9588:25784:1128/151625.883:VERBOSE1:chrome\updater\updater.cc:147] IsUserAdmin: 0, IsUserNonElevatedAdmin: 1, IsUACOn: 1, IsElevatedWithUACOn: 0, LUA: 1
+[9588:25784:1128/151625.887:VERBOSE1:chrome\updater\updater.cc:230] Unknown command line switch.
+[9588:25784:1128/151625.890:VERBOSE1:chrome\updater\updater.cc:423] UpdaterMain (--) returned 75009.
+[11028:2588:1128/151625.898:VERBOSE1:chrome\updater\updater.cc:423] UpdaterMain (--crash-handler) returned 0.

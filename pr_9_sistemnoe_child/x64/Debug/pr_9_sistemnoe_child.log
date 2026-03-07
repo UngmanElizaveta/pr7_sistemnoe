@@ -1,0 +1,3 @@
+﻿  pr_9_sistemnoe_child.cpp
+C:\pr31_ungman\pr_9_sistemnoe_child\pr_9_sistemnoe_child.cpp(13,12): warning C4312: приведение типов: преобразование из "int" в "HANDLE" большего размера
+  pr_9_sistemnoe_child.vcxproj -> C:\pr31_ungman\pr_9_sistemnoe\x64\Debug\pr_9_sistemnoe_child.exe
